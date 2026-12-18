@@ -1,0 +1,8 @@
+url: https://github.com/akkomylove/dsh-miku-style
+name: akkomylove/dsh-miku-style
+category: theme
+description:
+  en: Hatsune Miku fan theme for DeepSeek Harness with aqua glass surfaces, a ten-colour data palette and an animated chibi mascot.
+  zh: 给 DeepSeek Harness 的非官方初音未来主题，包含水青玻璃界面、十色数据盘与 Q 版逐帧动画吉祥物。
+icon: https://raw.githubusercontent.com/akkomylove/dsh-miku-style/master/miku-pack/avatar.webp
+tarball: https://github.com/akkomylove/dsh-miku-style/releases/download/v0.1.0/dsh-miku-style-0.1.0.tgz
